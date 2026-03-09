@@ -6,7 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BurgerHouse - Mazali tezkor taomlar</title>
+
     {%include 'components/_scripts_and_styles.html'%}
+
 </head>
 
 <body class="bg-dark-900 text-slate-50 font-outfit antialiased selection:bg-primary-500 selection:text-white">
@@ -15,11 +17,9 @@
 
     {%include 'components/_hero_section.html'%}
 
-    {%include 'components/_categories.html'%}
-
-    {%include 'components/_menu_products.html'%}
-
-    {%include 'components/_app_promo.html'%}
+    {%block main%}
+    Hello world
+    {%endblock%}
 
     {%include 'layout/footer.html'%}
 
